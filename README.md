@@ -1,16 +1,22 @@
-```
-████████╗██╗   ██╗███████╗    ███████╗████████╗ █████╗ ██████╗ ████████╗███████╗██████╗     ███╗   ███╗ ██████╗ ████████╗ ██████╗ ██████╗     ███╗   ██╗ ██████╗ ██╗███████╗███████╗
-╚══██╔══╝██║   ██║██╔════╝    ██╔════╝╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝██╔════╝██╔══██╗    ████╗ ████║██╔═══██╗╚══██╔══╝██╔═══██╗██╔══██╗    ████╗  ██║██╔═══██╗██║██╔════╝██╔════╝
-   ██║   ██║   ██║███████╗    ███████╗   ██║   ███████║██████╔╝   ██║   █████╗  ██████╔╝    ██╔████╔██║██║   ██║   ██║   ██║   ██║██████╔╝    ██╔██╗ ██║██║   ██║██║█████╗  ███████╗
-   ██║   ╚██╗ ██╔╝╚════██║    ╚════██║   ██║   ██╔══██║██╔══██╗   ██║   ██╔══╝  ██╔══██╗    ██║╚██╔╝██║██║   ██║   ██║   ██║   ██║██╔══██╗    ██║╚██╗██║██║   ██║██║██╔══╝  ╚════██║
-   ██║    ╚████╔╝ ███████║    ███████║   ██║   ██║  ██║██║  ██║   ██║   ███████╗██║  ██║    ██║ ╚═╝ ██║╚██████╔╝   ██║   ╚██████╔╝██║  ██║    ██║ ╚████║╚██████╔╝██║███████╗███████║
-   ╚═╝     ╚═══╝  ╚══════╝    ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝    ╚═╝     ╚═╝ ╚═════╝    ╚═╝    ╚═════╝ ╚═╝  ╚═╝    ╚═╝  ╚═══╝ ╚═════╝ ╚═╝╚══════╝╚══════╝
+████████╗ ██████╗ ██████╗ ██╗   ██╗████████╗██████╗ ██╗   ██╗
+╚══██╔══╝██╔═══██╗██╔══██╗╚██╗ ██╔╝╚══██╔══╝╚════██╗██║   ██║
+   ██║   ██║   ██║██████╔╝ ╚████╔╝    ██║    █████╔╝██║   ██║
+   ██║   ██║   ██║██╔══██╗  ╚██╔╝     ██║    ╚═══██╗╚██╗ ██╔╝
+   ██║   ╚██████╔╝██║  ██║   ██║      ██║   ██████╔╝ ╚████╔╝ 
+   ╚═╝    ╚═════╝ ╚═╝  ╚═╝   ╚═╝      ╚═╝   ╚═════╝   ╚═══╝  
+
+███╗   ███╗ ██████╗ ████████╗ ██████╗ ██████╗     ███╗   ██╗ ██████╗ ██╗███████╗███████╗
+████╗ ████║██╔═══██╗╚══██╔══╝██╔═══██╗██╔══██╗    ████╗  ██║██╔═══██╗██║██╔════╝██╔════╝
+██╔████╔██║██║   ██║   ██║   ██║   ██║██████╔╝    ██╔██╗ ██║██║   ██║██║█████╗  ███████╗
+██║╚██╔╝██║██║   ██║   ██║   ██║   ██║██╔══██╗    ██║╚██╗██║██║   ██║██║██╔══╝  ╚════██║
+██║ ╚═╝ ██║╚██████╔╝   ██║   ╚██████╔╝██║  ██║    ██║ ╚████║╚██████╔╝██║███████╗███████║
+╚═╝     ╚═╝ ╚═════╝    ╚═╝    ╚═════╝ ╚═╝  ╚═╝    ╚═╝  ╚═══╝ ╚═════╝ ╚═╝╚══════╝╚══════╝
 ```
 
-# TVS Starter Motor Noise Preprocessing & Analysis Pipeline
+# Starter Motor Noise Preprocessing & Analysis Pipeline
 
 **Industrial AI Acoustic Fault Detection System**  
-A production-grade Python pipeline for preprocessing, analyzing, and visualizing audio data from TVS starter motors. This system automatically detects and segments dominant noise regions, extracts acoustic features, and generates diagnostic plots — enabling data-driven quality inspection and predictive maintenance.
+A production-grade Python pipeline for preprocessing, analyzing, and visualizing audio data from starter motors. This system automatically detects and segments dominant noise regions, extracts acoustic features, and generates diagnostic plots — enabling data-driven quality inspection and predictive maintenance.
 
 ---
 
@@ -98,8 +104,8 @@ The pipeline is designed for industrial environments where consistent, repeatabl
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/tvs-starter-motor-noise-pipeline.git
-cd tvs-starter-motor-noise-pipeline
+git clone https://github.com/yourusername/starter-motor-noise-pipeline.git
+cd starter-motor-noise-pipeline
 
 # Install dependencies
 pip install -r requirements.txt
@@ -261,17 +267,3 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 ---
 
 > **Built for Industrial AI Acoustic Fault Detection** — © 2026
-</｜｜DSML｜｜>
-<task_progress>
-- [x] Analyze project structure and identify unnecessary files/folders
-- [x] Delete analysis_outputs/
-- [x] Delete logs/
-- [x] Delete metadata/
-- [x] Delete processed_dataset/
-- [x] Clean up empty/unnecessary folders in dataset/ (metadata subfolder)
-- [x] Clean up any __pycache__ directories
-- [x] Create .gitignore for generated files
-- [x] Update README.md with proper project name and description
-- [ ] Initialize git and make initial commit
-</task_progress>
-</write_to_file>
