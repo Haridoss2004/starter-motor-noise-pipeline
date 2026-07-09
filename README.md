@@ -1,18 +1,3 @@
-████████╗ ██████╗ ██████╗ ██╗   ██╗████████╗██████╗ ██╗   ██╗
-╚══██╔══╝██╔═══██╗██╔══██╗╚██╗ ██╔╝╚══██╔══╝╚════██╗██║   ██║
-   ██║   ██║   ██║██████╔╝ ╚████╔╝    ██║    █████╔╝██║   ██║
-   ██║   ██║   ██║██╔══██╗  ╚██╔╝     ██║    ╚═══██╗╚██╗ ██╔╝
-   ██║   ╚██████╔╝██║  ██║   ██║      ██║   ██████╔╝ ╚████╔╝ 
-   ╚═╝    ╚═════╝ ╚═╝  ╚═╝   ╚═╝      ╚═╝   ╚═════╝   ╚═══╝  
-
-███╗   ███╗ ██████╗ ████████╗ ██████╗ ██████╗     ███╗   ██╗ ██████╗ ██╗███████╗███████╗
-████╗ ████║██╔═══██╗╚══██╔══╝██╔═══██╗██╔══██╗    ████╗  ██║██╔═══██╗██║██╔════╝██╔════╝
-██╔████╔██║██║   ██║   ██║   ██║   ██║██████╔╝    ██╔██╗ ██║██║   ██║██║█████╗  ███████╗
-██║╚██╔╝██║██║   ██║   ██║   ██║   ██║██╔══██╗    ██║╚██╗██║██║   ██║██║██╔══╝  ╚════██║
-██║ ╚═╝ ██║╚██████╔╝   ██║   ╚██████╔╝██║  ██║    ██║ ╚████║╚██████╔╝██║███████╗███████║
-╚═╝     ╚═╝ ╚═════╝    ╚═╝    ╚═════╝ ╚═╝  ╚═╝    ╚═╝  ╚═══╝ ╚═════╝ ╚═╝╚══════╝╚══════╝
-```
-
 # Starter Motor Noise Preprocessing & Analysis Pipeline
 
 **Industrial AI Acoustic Fault Detection System**  
@@ -20,7 +5,7 @@ A production-grade Python pipeline for preprocessing, analyzing, and visualizing
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -35,7 +20,7 @@ A production-grade Python pipeline for preprocessing, analyzing, and visualizing
 
 ---
 
-## 🔍 Overview
+## Overview
 
 This project processes raw starter motor audio recordings (WAV files) through a multi-stage pipeline:
 
@@ -50,7 +35,7 @@ The pipeline is designed for industrial environments where consistent, repeatabl
 
 ---
 
-## ✨ Features
+## Features
 
 - **8-class classification-ready** — Supports healthy, gear, yoke, background, return, siren, abnormal, and unknown noise categories
 - **Automated noise reduction** — Light-touch spectral gating removes stationary background without distorting transient fault signatures
@@ -63,7 +48,7 @@ The pipeline is designed for industrial environments where consistent, repeatabl
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ├── dataset/                    # Raw input dataset (WAV files by class)
@@ -93,11 +78,11 @@ The pipeline is designed for industrial environments where consistent, repeatabl
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
-- Python ≥ 3.8
+- Python >= 3.8
 - pip (Python package installer)
 
 ### Installation
@@ -125,11 +110,11 @@ The pipeline will:
 
 ---
 
-## 🔬 Pipeline Steps
+## Pipeline Steps
 
 ### STEP 1 — Audio Loading
 - Reads WAV files from class folders
-- Supports mono and stereo formats (stereo → mono via channel averaging)
+- Supports mono and stereo formats (stereo -> mono via channel averaging)
 - Resamples to 22.05 kHz (standard for industrial acoustics)
 - Preserves original loudness characteristics
 
@@ -187,15 +172,15 @@ All results are logged to a CSV file in `metadata/feature_metadata.csv` and time
 
 ---
 
-## 📊 Outputs
+## Outputs
 
 ```
-processed_dataset/          ← Cleaned 5-second clips (PCM 16-bit WAV)
-├── healthy_noise/          → healthy_XXX_peak5s.wav
-├── gear_noise/             → gear_XXX_peak5s.wav
+processed_dataset/          <- Cleaned 5-second clips (PCM 16-bit WAV)
+├── healthy_noise/          -> healthy_XXX_peak5s.wav
+├── gear_noise/             -> gear_XXX_peak5s.wav
 └── ...
 
-analysis_outputs/           ← Diagnostic plots (PNG)
+analysis_outputs/           <- Diagnostic plots (PNG)
 └── {class_label}/
     ├── {label}_{filename}_overview.png
     ├── {label}_{filename}_waveform.png
@@ -204,7 +189,7 @@ analysis_outputs/           ← Diagnostic plots (PNG)
     └── {label}_{filename}_energy.png
 
 metadata/
-└── feature_metadata.csv    ← Complete feature dataset
+└── feature_metadata.csv    <- Complete feature dataset
 
 logs/
 └── pipeline_YYYYMMDD_HHMMSS.log
@@ -212,14 +197,14 @@ logs/
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 Key parameters adjustable in `main.py`:
 
 | Parameter | Default | Description |
 |-----------|---------|-------------|
 | `TARGET_SR` | 22050 Hz | Target sampling rate |
-| `PROP_DECREASE` | 0.75 | Noise reduction strength (0–1) |
+| `PROP_DECREASE` | 0.75 | Noise reduction strength (0-1) |
 | `N_STD_THRESH` | 1.3 | Noise threshold conservativeness |
 | `PEAK_DURATION_SEC` | 5.0 | Target clip duration (seconds) |
 | `MIN_RMS_THRESHOLD` | 1e-5 | Minimum RMS for validation |
@@ -228,9 +213,9 @@ Key parameters adjustable in `main.py`:
 
 ---
 
-## 🛠️ Requirements
+## Requirements
 
-- **Python** ≥ 3.8
+- **Python** >= 3.8
 - **librosa** — Audio analysis
 - **noisereduce** — Spectral gating noise reduction
 - **scipy** — Scientific computing
@@ -242,7 +227,7 @@ Key parameters adjustable in `main.py`:
 
 ---
 
-## 🗂️ Dataset Organization
+## Dataset Organization
 
 Place WAV files in the `dataset/` directory, organized into class subfolders:
 
@@ -260,10 +245,10 @@ dataset/
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ---
 
-> **Built for Industrial AI Acoustic Fault Detection** — © 2026
+> Built for Industrial AI Acoustic Fault Detection — (c) 2026
