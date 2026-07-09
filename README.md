@@ -251,4 +251,5 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ---
 
-> Built for Industrial AI Acoustic Fault Detection — (c) 2026
+> Built for Industrial AI Acoustic Fault Detection — (c) 2026#   s t a r t e r - m o t o r - n o i s e - p i p e l i n e  
+ 
