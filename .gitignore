@@ -1,0 +1,41 @@
+# =============================================================================
+# .gitignore — TVS Starter Motor Noise Preprocessing & Analysis Pipeline
+# =============================================================================
+
+# --- Generated Output Directories ---
+processed_dataset/
+analysis_outputs/
+logs/
+metadata/
+dataset/metadata/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Environment ---
+.env
+.venv
+venv/
+env/
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
